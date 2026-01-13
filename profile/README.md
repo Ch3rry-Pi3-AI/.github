@@ -1,4 +1,4 @@
-# <span style="color:#2f81f7">**`Ch3rry Pi3 | MLOps + LLMOps`**</span>
+# <span style="color:#2f81f7">**`Ch3rry Pi3 | MLOps + LLMOps | End-2-End Projects`**</span>
 
 A portfolio organisation focused on **production-minded Machine Learning Operations and LLM Operations** across cloud providers. Repositories here demonstrate how to take models from **data ingestion → training → tracking → deployment → monitoring**, and how to ship **LLM-powered applications** with secure infrastructure, CI/CD, and repeatable environments.
 
